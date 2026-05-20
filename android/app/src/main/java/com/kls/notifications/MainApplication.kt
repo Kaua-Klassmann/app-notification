@@ -1,4 +1,4 @@
-package com.app_notifications
+package com.kls.notifications
 
 import android.app.Application
 import com.facebook.react.PackageList

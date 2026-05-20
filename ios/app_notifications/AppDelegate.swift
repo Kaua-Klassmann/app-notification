@@ -24,7 +24,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     window = UIWindow(frame: UIScreen.main.bounds)
 
     factory.startReactNative(
-      withModuleName: "app_notifications",
+      withModuleName: "Notifications",
       in: window,
       launchOptions: launchOptions
     )
